@@ -1,0 +1,110 @@
+[
+  {
+    "relative_path": "models/course/cruisecontrol.slx",
+    "source_file": "cruisecontrol.slx",
+    "sha256": "deb7c2878550818e339660f0583d41ed70345fcfbce6f02ba310198656a2f4d4",
+    "bytes": 79949
+  },
+  {
+    "relative_path": "models/course/cruise_control_root_locus.m",
+    "source_file": "cruise_control_root_locus.m",
+    "sha256": "623d7d2e1bf3e0f00c47f01b10ff6f999091af2b9cacdd2cfac6924396ac167b",
+    "bytes": 4092
+  },
+  {
+    "relative_path": "models/design-variants/modified_cruisecontrol.slx",
+    "source_file": "modified_cruisecontrol.slx",
+    "sha256": "0efc3fc57cbb09acfa3ad57e24949318123062810a9f434132a9d09598a13ca9",
+    "bytes": 73796
+  },
+  {
+    "relative_path": "models/design-variants/root_locus_design_model.slx",
+    "source_file": "root_locus_design_model.slx",
+    "sha256": "3be6cbf4f12a32029e78397cd28c1783ab27807ef44742de735c375c05648532",
+    "bytes": 66686
+  },
+  {
+    "relative_path": "models/design-variants/build_modified_cruisecontrol_model.m",
+    "source_file": "build_modified_cruisecontrol_model.m",
+    "sha256": "84a1824ef21a8ed561580b8930d8708f156acfe900f03538dc4ac29c527073e0",
+    "bytes": 5668
+  },
+  {
+    "relative_path": "models/design-variants/build_root_locus_design_model.m",
+    "source_file": "build_root_locus_design_model.m",
+    "sha256": "1b9f14f42848c7a896de8b5726be46e05e40f5f8c7c96de8a1da7f906f45be4a",
+    "bytes": 3095
+  },
+  {
+    "relative_path": "models/design-variants/open_root_locus_from_model.m",
+    "source_file": "open_root_locus_from_model.m",
+    "sha256": "4c0f847d2051292f8712f86b95cc460961a32733d0fab6c715b8fb584ec49a1c",
+    "bytes": 491
+  },
+  {
+    "relative_path": "models/archive/cruisecontrol-drive-snapshot.slx",
+    "source_file": "cruisecontrol.slx",
+    "sha256": "6bd5d9db6426fa00cbefab4234b65fd324948627877d7cf4ba3a12eaa08bd89c",
+    "bytes": 24871
+  },
+  {
+    "relative_path": "firmware/updated-rtos/updated-rtos.ino",
+    "source_file": "RTOS_Updated_Code.ino.bin",
+    "sha256": "6fd9b8e02ddaebd797f25d49e451118f41d907166eb356791412df9e00c03137",
+    "bytes": 15763
+  },
+  {
+    "relative_path": "firmware/prior-rtos/prior-rtos.ino",
+    "source_file": "RTOS_Code.ino.bin",
+    "sha256": "fd6e6d95d8cb84a67edd3db45414c7f4e4aad7974301fede3219e3bf393e61e6",
+    "bytes": 9121
+  },
+  {
+    "relative_path": "firmware/non-rtos-baseline/non-rtos-baseline.ino",
+    "source_file": "CruisControlcode.ino.bin",
+    "sha256": "f06ba43b84cfc77ebb40c4b199d3fcced4df5f99c52acd2bbdbda53f6c00b433",
+    "bytes": 12072
+  },
+  {
+    "relative_path": "mechanical/ESET 462 Motor Mount.f3d",
+    "source_file": "ESET 462 Motor Mount.f3d",
+    "sha256": "2219b286ea093742ef85b6dc21d2699ef6ecab73581ff6e20b56d6ac0849ebb6",
+    "bytes": 76925
+  },
+  {
+    "relative_path": "mechanical/ESET 462 Motor Mount.step",
+    "source_file": "ESET 462 Motor Mount.step",
+    "sha256": "0351b1304d249eb24fe3fe65955fdf4c8667355aebd722e307cad1b06727ecac",
+    "bytes": 38592
+  },
+  {
+    "relative_path": "mechanical/ESET 462 Project Cruise Control Motor Bracket.step",
+    "source_file": "ESET 462 Project Cruise Control Motor Bracket.step",
+    "sha256": "01cda7e3cf0ff85ffaea4c07c4474cadf58dd9757d466124ff20ccbfbfcd031e",
+    "bytes": 42864
+  },
+  {
+    "relative_path": "mechanical/LCD holder V2.step",
+    "source_file": "LCD holder V2.step",
+    "sha256": "1bcd8f70054f12d1e5ed97f679b9b2eba763dc929bb11f28819cdd3ba2c8f4a0",
+    "bytes": 39573
+  },
+  {
+    "relative_path": "testing/Target_Speed_20rads.csv",
+    "source_file": "Target_Speed_20rads.csv",
+    "sha256": "fc9004b3949988611cdc35e74e90977f2857b96778b612284e8480df1e7ed205",
+    "bytes": 32440
+  },
+  {
+    "relative_path": "testing/Target_Speed_30rads.csv",
+    "source_file": "Target_Speed_30rads.csv",
+    "sha256": "a980f95e658d51e1024abaf2dc9e0a11564649e37f9e27615b23b1c55324d15f",
+    "bytes": 50237
+  },
+  {
+    "relative_path": "docs/conceptual-block-diagram.png",
+    "source_file": "Conceptual Block Diagram.png",
+    "sha256": "28cba694b60c99c27747daa5fe16e7f491be712e1ea1d9140acce7dc9c085052",
+    "bytes": 83061
+  }
+]

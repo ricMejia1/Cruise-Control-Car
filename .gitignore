@@ -1,0 +1,13 @@
+# Local tools and generated simulation state
+.DS_Store
+Thumbs.db
+*.asv
+*.autosave
+*.slxc
+slprj/
+codegen/
+sccprj/
+*.prj.backup
+__pycache__/
+.env
+*.log
